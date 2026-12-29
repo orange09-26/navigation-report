@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "maps": 40,
+    "obs_window": 7,
+    "episodes": 560,
+    "qwen_used": false,
+    "astar_call_violations": 0,
+    "prediction_windows": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      "global"
+    ],
+    "strategies": [
+      "unet_baseline",
+      "history_safe"
+    ],
+    "history_safe_rule": "Current candidates always remain in competition. Historical rank-2/3 frontier candidates are re-scored only after a dead end or failure using current DFS return cost, current confirmed-map distance, and an age-discounted prediction advantage. Switching requires beating the current best by a 1.0 score margin."
+  },
+  "results": [
+    {
+      "prediction_window": 9,
+      "method": "unet_w9",
+      "SR": 1,
+      "SPL": 0.8234115834957456,
+      "forward_steps": 49.125,
+      "duplicate_edges": 2.1,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.8089976675538647
+    },
+    {
+      "prediction_window": 10,
+      "method": "unet_w10",
+      "SR": 1,
+      "SPL": 0.7758837387844888,
+      "forward_steps": 52.975,
+      "duplicate_edges": 3.675,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7757483156844631
+    },
+    {
+      "prediction_window": 11,
+      "method": "unet_w11",
+      "SR": 0.975,
+      "SPL": 0.7745313368723532,
+      "forward_steps": 52.425,
+      "duplicate_edges": 3.575,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7813614404585176
+    },
+    {
+      "prediction_window": 12,
+      "method": "unet_w12",
+      "SR": 0.975,
+      "SPL": 0.7520283370269133,
+      "forward_steps": 53.625,
+      "duplicate_edges": 4.25,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7664790977347214
+    },
+    {
+      "prediction_window": 13,
+      "method": "unet_w13",
+      "SR": 0.975,
+      "SPL": 0.7641578543184064,
+      "forward_steps": 53.225,
+      "duplicate_edges": 4.225,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7726959359236705
+    },
+    {
+      "prediction_window": 15,
+      "method": "unet_w15",
+      "SR": 0.975,
+      "SPL": 0.7152527246076257,
+      "forward_steps": 56.525,
+      "duplicate_edges": 6.45,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7690450421549616
+    },
+    {
+      "prediction_window": "global",
+      "method": "unet_full",
+      "SR": 0.95,
+      "SPL": 0.7690420602453802,
+      "forward_steps": 52.15,
+      "duplicate_edges": 3,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7831085718952309
+    },
+    {
+      "prediction_window": 9,
+      "method": "historysafe_w9",
+      "SR": 1,
+      "SPL": 0.8234115834957456,
+      "forward_steps": 49.125,
+      "duplicate_edges": 2.1,
+      "history_returns": 0.025,
+      "local_occ_acc_unseen": 0.8082531716231287
+    },
+    {
+      "prediction_window": 10,
+      "method": "historysafe_w10",
+      "SR": 1,
+      "SPL": 0.774762082183971,
+      "forward_steps": 53.075,
+      "duplicate_edges": 3.775,
+      "history_returns": 0.025,
+      "local_occ_acc_unseen": 0.7745228964361642
+    },
+    {
+      "prediction_window": 11,
+      "method": "historysafe_w11",
+      "SR": 0.975,
+      "SPL": 0.7734096802718355,
+      "forward_steps": 52.525,
+      "duplicate_edges": 3.675,
+      "history_returns": 0.025,
+      "local_occ_acc_unseen": 0.7808755273163251
+    },
+    {
+      "prediction_window": 12,
+      "method": "historysafe_w12",
+      "SR": 0.975,
+      "SPL": 0.7520283370269133,
+      "forward_steps": 53.625,
+      "duplicate_edges": 4.25,
+      "history_returns": 0,
+      "local_occ_acc_unseen": 0.7664790977347214
+    },
+    {
+      "prediction_window": 13,
+      "method": "historysafe_w13",
+      "SR": 0.975,
+      "SPL": 0.764555894734818,
+      "forward_steps": 53.175,
+      "duplicate_edges": 4.35,
+      "history_returns": 0.025,
+      "local_occ_acc_unseen": 0.7736724556782838
+    },
+    {
+      "prediction_window": 15,
+      "method": "historysafe_w15",
+      "SR": 0.975,
+      "SPL": 0.7164444740346693,
+      "forward_steps": 56.325,
+      "duplicate_edges": 6.35,
+      "history_returns": 0.05,
+      "local_occ_acc_unseen": 0.7693078562338214
+    },
+    {
+      "prediction_window": "global",
+      "method": "historysafe_full",
+      "SR": 0.975,
+      "SPL": 0.7805584536880031,
+      "forward_steps": 52.075,
+      "duplicate_edges": 2.9,
+      "history_returns": 0.05,
+      "local_occ_acc_unseen": 0.7824222882275155
+    }
+  ],
+  "paired_comparison": [
+    {
+      "prediction_window": "9",
+      "base_SR": 1,
+      "base_SPL": 0.8234115834957456,
+      "history_SR": 1,
+      "history_SPL": 0.8234115834957456,
+      "delta_SR": 0,
+      "delta_SPL": 0.0,
+      "history_returns": 0.025
+    },
+    {
+      "prediction_window": "10",
+      "base_SR": 1,
+      "base_SPL": 0.7758837387844888,
+      "history_SR": 1,
+      "history_SPL": 0.774762082183971,
+      "delta_SR": 0,
+      "delta_SPL": -0.001121656600517773,
+      "history_returns": 0.025
+    },
+    {
+      "prediction_window": "11",
+      "base_SR": 0.975,
+      "base_SPL": 0.7745313368723532,
+      "history_SR": 0.975,
+      "history_SPL": 0.7734096802718355,
+      "delta_SR": 0.0,
+      "delta_SPL": -0.001121656600517662,
+      "history_returns": 0.025
+    },
+    {
+      "prediction_window": "12",
+      "base_SR": 0.975,
+      "base_SPL": 0.7520283370269133,
+      "history_SR": 0.975,
+      "history_SPL": 0.7520283370269133,
+      "delta_SR": 0.0,
+      "delta_SPL": 0.0,
+      "history_returns": 0
+    },
+    {
+      "prediction_window": "13",
+      "base_SR": 0.975,
+      "base_SPL": 0.7641578543184064,
+      "history_SR": 0.975,
+      "history_SPL": 0.764555894734818,
+      "delta_SR": 0.0,
+      "delta_SPL": 0.0003980404164115603,
+      "history_returns": 0.025
+    },
+    {
+      "prediction_window": "15",
+      "base_SR": 0.975,
+      "base_SPL": 0.7152527246076257,
+      "history_SR": 0.975,
+      "history_SPL": 0.7164444740346693,
+      "delta_SR": 0.0,
+      "delta_SPL": 0.0011917494270435869,
+      "history_returns": 0.05
+    },
+    {
+      "prediction_window": "global",
+      "base_SR": 0.95,
+      "base_SPL": 0.7690420602453802,
+      "history_SR": 0.975,
+      "history_SPL": 0.7805584536880031,
+      "delta_SR": 0.025000000000000022,
+      "delta_SPL": 0.011516393442622896,
+      "history_returns": 0.05
+    }
+  ]
+}
